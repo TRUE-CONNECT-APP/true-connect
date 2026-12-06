@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support in Telegram / Поддержка в Telegram
+    url: https://t.me/truevpn_rusbot
+    about: Questions about your subscription, key, payment or devices. Fastest way to get help. / Вопросы о подписке, ключе, оплате и устройствах. Так быстрее всего.
+  - name: Your account / Личный кабинет
+    url: https://true-connect.app/cabinet
+    about: Your key, subscription and the list of your devices. / Ключ, подписка и список ваших устройств.
+  - name: Security issue / Уязвимость
+    url: https://github.com/TRUE-CONNECT-APP/true-connect/blob/main/SECURITY.md
+    about: Please report security problems privately, not in a public issue. / Об уязвимостях пишите лично, не в открытый issue.
