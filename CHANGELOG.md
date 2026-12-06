@@ -1,0 +1,49 @@
+# Changelog
+
+All notable changes to the TRUE CONNECT app. Newest first.
+Version numbers follow the pattern `0.3.5 (build 18)`: the build number grows with every release.
+
+## 0.3.5 (build 18) — 2026-12-05
+
+### Added
+- **macOS app.** One universal file for Intel and Apple silicon, macOS 13 or later. A background service handles the connection; your Mac asks for the administrator password once. Includes the kill switch (off by default) and in-app updates: the app opens the new disk image, asks you to quit it first and keeps the instructions on screen.
+- **Linux beta** (published 2026-12-06): packages for x86_64 and arm64 in four formats: `.deb`, `.rpm`, Arch `.pkg.tar.zst` and `.AppImage`. Tray icon and "Start at login". No kill switch yet, and automatic updates for Linux are not switched on yet.
+
+### Fixed
+- **Settings → About → Check for updates** now finds and installs new builds on Windows and Android.
+
+## 0.3.5 (build 17) — 2026-12-04
+
+### Changed
+- **Kill switch is off by default** on Windows and Android. After this update it is switched off once for everyone. If you turn it on again, it stays on after restarts and later updates.
+
+## 0.3.5 (build 16) — 2026-12-04
+
+### Added
+- **Status codes.** Every error shows a short code (for example `M-01`) and the app version, so support can see what happened from a screenshot.
+
+### Fixed
+- **Windows:** connecting again right after **Disconnect** works again.
+
+### Changed
+- Updated icons throughout the app.
+
+## 0.3.5 (build 15) — 2026-12-04
+
+### Added
+- **Latency** in milliseconds next to every country, next to **Best server** and on the main screen.
+- **Kill switch:** if the connection drops, the internet stays closed until it is back or you press **Disconnect**.
+
+### Changed
+- New design: a larger subscription card with a **Renew** button and a clear **Best server / AUTO** card.
+- Clearer errors: separate screens for **All spots are taken** and **Your subscription has ended**, each with buttons; a quiet re-check after "The server is not responding".
+- Smoother animation of the connect button.
+- The update screen no longer offers **Cancel** in the middle of installation.
+
+### Fixed
+- **Android 11 and later:** the connection could fail to start.
+
+## 0.3.5 (builds 12–14) — 2026-12-03
+
+### Added
+- **Verified in-app updates.** The app checks the digital signature of the update list and the checksum of the downloaded file before installing it.
