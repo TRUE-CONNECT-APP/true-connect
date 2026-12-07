@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="Последний выпуск" src="https://img.shields.io/badge/release-0.3.5%20(build%2018)-c6ff2e?style=flat-square"></a>
+  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="Последний выпуск" src="https://img.shields.io/badge/release-0.3.5%20(build%2019)-c6ff2e?style=flat-square"></a>
   <img alt="Windows 10 и 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square">
   <img alt="macOS 13 и новее" src="https://img.shields.io/badge/macOS-13%2B-555555?style=flat-square">
   <img alt="Android 7.0 и новее" src="https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square">
@@ -71,7 +71,7 @@ TRUE CONNECT: приложение сервиса [TRUE CONNECT](https://true-co
 
 ## Скачать
 
-Сейчас актуальна версия **0.3.5, сборка 18**. Ссылки ниже всегда ведут на самый свежий выпуск.
+Сейчас актуальна версия **0.3.5, сборка 19**. Ссылки ниже всегда ведут на самый свежий выпуск.
 
 | Система | Файл | Что нужно |
 | --- | --- | --- |
@@ -84,7 +84,7 @@ TRUE CONNECT: приложение сервиса [TRUE CONNECT](https://true-co
 Инструкции по шагам: [Windows](docs/install-windows.ru.md) · [Android](docs/install-android.ru.md) · [macOS](docs/install-macos.ru.md) · [Linux](docs/install-linux.ru.md)
 
 > [!NOTE]
-> **Linux пока в ранней бете.** Пакеты ставятся, а подключение ещё проверяем на настоящих системах, и на каких-то дистрибутивах оно может не заработать. Уже известно: на Ubuntu 26.04 приложение пока не запускается. В бете для Linux нет KillSwitch, и автообновления для Linux ещё не включены.
+> **Linux пока в ранней бете.** Пакеты ставятся, а подключение ещё проверяем на настоящих системах, и на каких-то дистрибутивах оно может не заработать. В бете для Linux нет KillSwitch, и автообновления для Linux ещё не включены.
 
 ## Быстрый старт
 

@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="Última versión" src="https://img.shields.io/badge/release-0.3.5%20(build%2018)-c6ff2e?style=flat-square"></a>
+  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="Última versión" src="https://img.shields.io/badge/release-0.3.5%20(build%2019)-c6ff2e?style=flat-square"></a>
   <img alt="Windows 10 y 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square">
   <img alt="macOS 13 o posterior" src="https://img.shields.io/badge/macOS-13%2B-555555?style=flat-square">
   <img alt="Android 7.0 o posterior" src="https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square">
@@ -72,7 +72,7 @@ En este repositorio publicamos las versiones listas para instalar, las guías de
 
 ## Descargar
 
-Versión actual: **0.3.5, compilación 18**. Los enlaces apuntan siempre a la versión más reciente.
+Versión actual: **0.3.5, compilación 19**. Los enlaces apuntan siempre a la versión más reciente.
 
 | Sistema | Descarga | Requisitos |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ Versión actual: **0.3.5, compilación 18**. Los enlaces apuntan siempre a la ve
 Guías paso a paso (en inglés): [Windows](docs/install-windows.md) · [Android](docs/install-android.md) · [macOS](docs/install-macos.md) · [Linux](docs/install-linux.md)
 
 > [!NOTE]
-> **Linux está en beta temprana.** Los paquetes se instalan, pero la conexión todavía se está probando en equipos reales y puede no funcionar en todas las distribuciones. Problema conocido: la app aún no arranca en Ubuntu 26.04. La beta de Linux no tiene kill switch y las actualizaciones automáticas para Linux aún no están activadas.
+> **Linux está en beta temprana.** Los paquetes se instalan, pero la conexión todavía se está probando en equipos reales y puede no funcionar en todas las distribuciones. La beta de Linux no tiene kill switch y las actualizaciones automáticas para Linux aún no están activadas.
 
 ## Primeros pasos
 

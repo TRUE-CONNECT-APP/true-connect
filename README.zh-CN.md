@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="最新版本" src="https://img.shields.io/badge/release-0.3.5%20(build%2018)-c6ff2e?style=flat-square"></a>
+  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="最新版本" src="https://img.shields.io/badge/release-0.3.5%20(build%2019)-c6ff2e?style=flat-square"></a>
   <img alt="Windows 10 和 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square">
   <img alt="macOS 13 及以上" src="https://img.shields.io/badge/macOS-13%2B-555555?style=flat-square">
   <img alt="Android 7.0 及以上" src="https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square">
@@ -72,7 +72,7 @@ TRUE CONNECT 是 [TRUE CONNECT](https://true-connect.app) 服务的电脑和手�
 
 ## 下载
 
-当前版本：**0.3.5（构建 18）**。下面的链接始终指向最新版本。
+当前版本：**0.3.5（构建 19）**。下面的链接始终指向最新版本。
 
 | 系统 | 下载 | 要求 |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ TRUE CONNECT 是 [TRUE CONNECT](https://true-connect.app) 服务的电脑和手�
 分步安装指南（英文）：[Windows](docs/install-windows.md) · [Android](docs/install-android.md) · [macOS](docs/install-macos.md) · [Linux](docs/install-linux.md)
 
 > [!NOTE]
-> **Linux 版仍处于早期测试阶段。** 安装包可以正常安装，但连接功能仍在真实系统上测试，未必能在所有发行版上使用。已知问题：应用暂时无法在 Ubuntu 26.04 上启动。Linux 测试版没有断线保护，Linux 的自动更新也尚未开启。
+> **Linux 版仍处于早期测试阶段。** 安装包可以正常安装，但连接功能仍在真实系统上测试，未必能在所有发行版上使用。Linux 测试版没有断线保护，Linux 的自动更新也尚未开启。
 
 ## 快速上手
 

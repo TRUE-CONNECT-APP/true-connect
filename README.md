@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/release-0.3.5%20(build%2018)-c6ff2e?style=flat-square"></a>
+  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="Latest release" src="https://img.shields.io/badge/release-0.3.5%20(build%2019)-c6ff2e?style=flat-square"></a>
   <img alt="Windows 10 and 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square">
   <img alt="macOS 13 or later" src="https://img.shields.io/badge/macOS-13%2B-555555?style=flat-square">
   <img alt="Android 7.0 or later" src="https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square">
@@ -39,7 +39,7 @@ This repository is where we publish ready-to-install builds, installation guides
 
 - **Sign in with a key.** Copy the key from your [account](https://true-connect.app/cabinet) or from the Telegram bot and paste it into the app. No passwords to remember.
 - **Best server, automatically.** The app picks a fast server and switches to another one if it stops responding. You can also choose a country yourself and pin favourites.
-- **Latency at a glance.** Every country shows its response time in milliseconds, marked as fast, fair or slow, measured before you connect.
+- **Latency at a glance.** Every country shows its response time in milliseconds, marked as fast, fair or slow, measured before you connect. If another app on the device is answering the connection tests, the app says so instead of showing false numbers.
 - **Smart route.** Some Russian sites can open directly while everything else goes through the secure connection. You can add your own exceptions for sites, and for apps on Android.
 - **Kill switch.** If the connection drops, internet access stays closed until it is back. It is **off by default** and can be turned on in Settings (Windows, macOS, Android).
 - **Connect on launch, start with the system.** The app can connect as soon as it opens, and on Windows and macOS it can start when you sign in. Both are off by default.
@@ -71,7 +71,7 @@ This repository is where we publish ready-to-install builds, installation guides
 
 ## Download
 
-Current version: **0.3.5, build 18**. Every file below always points to the newest release.
+Current version: **0.3.5, build 19**. Every file below always points to the newest release.
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
@@ -84,7 +84,7 @@ Current version: **0.3.5, build 18**. Every file below always points to the newe
 Step-by-step guides: [Windows](docs/install-windows.md) · [Android](docs/install-android.md) · [macOS](docs/install-macos.md) · [Linux](docs/install-linux.md)
 
 > [!NOTE]
-> **Linux is an early beta.** The packages install, but the connection is still being tested on real systems and may not work on every distribution. Known issue: the app does not start on Ubuntu 26.04 yet. The Linux beta has no kill switch, and automatic updates for Linux are not switched on yet.
+> **Linux is a beta.** The packages are installed and removed in clean test environments on Ubuntu, Debian, Fedora, openSUSE and Arch, but real systems vary, so please tell us if something does not work. The Linux beta has no kill switch, and automatic updates for Linux are not switched on yet.
 
 ## Quick start
 

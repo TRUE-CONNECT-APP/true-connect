@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="Son sürüm" src="https://img.shields.io/badge/release-0.3.5%20(build%2018)-c6ff2e?style=flat-square"></a>
+  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="Son sürüm" src="https://img.shields.io/badge/release-0.3.5%20(build%2019)-c6ff2e?style=flat-square"></a>
   <img alt="Windows 10 ve 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square">
   <img alt="macOS 13 ve üzeri" src="https://img.shields.io/badge/macOS-13%2B-555555?style=flat-square">
   <img alt="Android 7.0 ve üzeri" src="https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square">
@@ -72,7 +72,7 @@ Bu depoda kuruluma hazır sürümleri, kurulum kılavuzlarını ve değişiklik 
 
 ## İndir
 
-Güncel sürüm: **0.3.5, derleme 18**. Bağlantılar her zaman en yeni sürüme gider.
+Güncel sürüm: **0.3.5, derleme 19**. Bağlantılar her zaman en yeni sürüme gider.
 
 | Sistem | İndir | Gereksinimler |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ Güncel sürüm: **0.3.5, derleme 18**. Bağlantılar her zaman en yeni sürüme
 Adım adım kılavuzlar (İngilizce): [Windows](docs/install-windows.md) · [Android](docs/install-android.md) · [macOS](docs/install-macos.md) · [Linux](docs/install-linux.md)
 
 > [!NOTE]
-> **Linux erken beta aşamasındadır.** Paketler kuruluyor, ancak bağlantı gerçek sistemlerde hâlâ test ediliyor ve her dağıtımda çalışmayabilir. Bilinen sorun: Uygulama Ubuntu 26.04'te henüz açılmıyor. Linux betasında kill switch yok; Linux için otomatik güncellemeler de henüz açılmadı.
+> **Linux erken beta aşamasındadır.** Paketler kuruluyor, ancak bağlantı gerçek sistemlerde hâlâ test ediliyor ve her dağıtımda çalışmayabilir. Linux betasında kill switch yok; Linux için otomatik güncellemeler de henüz açılmadı.
 
 ## Hızlı başlangıç
 
