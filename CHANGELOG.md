@@ -3,6 +3,23 @@
 All notable changes to the TRUE CONNECT app. Newest first.
 Version numbers follow the pattern `0.3.5 (build 18)`: the build number grows with every release.
 
+## 0.3.5 (build 19) — 2026-12-07
+
+### Added
+- **Live grid background** behind every screen. It pauses in the background and stays still with **Reduce motion** on.
+- **Spring press** on server and settings rows; the selection check mark and the AUTO badge appear with the same motion.
+
+### Fixed
+- **Latency with another tunnel app running.** When another app on the device answers connection tests on your own computer, every country used to show about 1 ms and the best server was picked at random. The app now detects this, shows a note instead of false numbers and keeps the subscription order.
+- **Linux:** first start with no `sg`, no `newgrp` and no re-login. The launcher no longer depends on `sg`, which some distributions (for example Ubuntu 26.04) do not ship.
+- **Linux:** the service socket stays closed to other local users and group membership is checked on every connection; a reload can no longer switch the service off.
+- **Linux:** the AppImage starts on a system without GTK 3 installed.
+- **Linux:** the .deb, .rpm and Arch packages install when `/opt` is writable by everyone.
+
+### Changed
+- The TRUE CONNECT wordmark has a lime CONNECT.
+- Better spacing in Settings; **Sign out / use another key** is a red button.
+
 ## 0.3.5 (build 18) — 2026-12-05
 
 ### Added
