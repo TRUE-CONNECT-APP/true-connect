@@ -3,8 +3,7 @@
 **English** · [Русский](install-linux.ru.md)
 
 > [!IMPORTANT]
-> **This is an early beta.** The packages install, but the connection is still being tested on real systems and may not work on every distribution.
-> - The app does not start on **Ubuntu 26.04** yet.
+> **This is a beta.** The packages are installed, reinstalled and removed in clean test environments on Ubuntu 22.04 and 24.04, Debian 12, Fedora, openSUSE Tumbleweed and Arch (Manjaro on arm64), but real systems vary and the connection may not work on every distribution.
 > - The Linux beta has **no kill switch**.
 > - **Automatic updates are not switched on** for Linux yet. Install new versions by hand (see [Updates](#updates)).
 >
@@ -27,7 +26,7 @@
 | Arch, Manjaro | [true-connect-linux-x64.pkg.tar.zst](https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest/download/true-connect-linux-x64.pkg.tar.zst) | [true-connect-linux-arm64.pkg.tar.zst](https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest/download/true-connect-linux-arm64.pkg.tar.zst) |
 | Anything else | [true-connect-linux-x64.AppImage](https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest/download/true-connect-linux-x64.AppImage) | [true-connect-linux-arm64.AppImage](https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest/download/true-connect-linux-arm64.AppImage) |
 
-We recommend checking the file first: download `SHA256SUMS.txt` from the same release into the same folder and run `sha256sum --check --ignore-missing SHA256SUMS.txt`.
+We recommend checking the file first: download `SHA256SUMS.txt` from the same release into the same folder and run `sha256sum --check --ignore-missing SHA256SUMS.txt`. Every line should end with `OK`. If one says `FAILED`, do not install that file.
 
 ## Step 2. Install
 
@@ -66,13 +65,13 @@ chmod +x true-connect-linux-x64.AppImage
 ./true-connect-linux-x64.AppImage
 ```
 
-The first time, the AppImage offers to install the TRUE CONNECT service, which sets up the network. Agree and enter the administrator password. The app itself runs as your normal user.
+The first time, the AppImage offers to install the TRUE CONNECT service, which sets up the network. Agree and enter the administrator password. The app itself runs as your normal user. The AppImage also starts on a minimal system without GTK 3: it carries its own copy.
 
 ## Step 3. Start the app
 
 Open **TRUE CONNECT** from your applications menu. Start it as your normal user, not as root.
 
-The first time, the system may ask for the administrator password. This gives your user access to the TRUE CONNECT service.
+The first time, the system asks for the administrator password once. This adds your user to the `true-connect` group, which allows you to use the TRUE CONNECT service. The app works right away: you do not need to log out and back in. Other users on the computer cannot use the service.
 
 ## Step 4. Sign in and connect
 
