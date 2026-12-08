@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="最新版本" src="https://img.shields.io/badge/release-0.3.5%20(build%2019)-c6ff2e?style=flat-square"></a>
+  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="最新版本" src="https://img.shields.io/badge/release-0.3.5%20(build%2021)-c6ff2e?style=flat-square"></a>
   <img alt="Windows 10 和 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square">
   <img alt="macOS 13 及以上" src="https://img.shields.io/badge/macOS-13%2B-555555?style=flat-square">
   <img alt="Android 7.0 及以上" src="https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square">
@@ -72,7 +72,7 @@ TRUE CONNECT 是 [TRUE CONNECT](https://true-connect.app) 服务的电脑和手�
 
 ## 下载
 
-当前版本：**0.3.5（构建 19）**。下面的链接始终指向最新版本。
+当前版本：Windows 为 **0.3.5（构建 21）**。Android、macOS 和 Linux 仍为 **构建 19**，没有变化。下面的链接始终指向最新版本。
 
 | 系统 | 下载 | 要求 |
 | --- | --- | --- |
