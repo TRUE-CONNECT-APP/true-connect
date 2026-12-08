@@ -57,6 +57,8 @@ The first time, the app shows a short "Before you start" screen. Read it and cli
 
 That's it. To stop, click the same button: **Disconnect**.
 
+The close button (X) does not quit the app: TRUE CONNECT hides to the notification area next to the clock and the connection keeps running. Click the icon there to open the window again. To quit completely, right-click the icon and choose **Quit**.
+
 ## Useful settings
 
 Open **Settings** (gear icon):
