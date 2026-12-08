@@ -3,6 +3,21 @@
 All notable changes to the TRUE CONNECT app. Newest first.
 Version numbers follow the pattern `0.3.5 (build 18)`: the build number grows with every release.
 
+## 0.3.5 (build 21) — 2026-12-08
+
+Windows only. Android, macOS and Linux stay on build 19 and there is no new file for them. Build 20 was never released; its changes are included here.
+
+### Fixed
+- **Windows: Disconnect no longer closes the app.** On some computers the app quit on the first or second **Disconnect**.
+- **Windows:** connecting again right after **Disconnect** no longer starts in "No network" when Windows has not yet re-checked the network, for example while another tunnel app is running.
+- **Windows:** while the previous connection is closing, the screen says "Closing the previous connection…" instead of "Connecting…".
+- **Windows:** the "previous connection is still closing" error is less likely. The app now waits up to 30 seconds (it was 15) for the old network adapter to be removed and retries the removal once.
+- **Windows:** starting the app a second time while the first copy is still closing no longer does nothing. The new copy waits a few seconds and opens.
+
+### Changed
+- **Windows: the close button (X) hides the window to the notification area.** The connection keeps running. To quit, right-click the TRUE CONNECT icon in the tray and choose **Quit**. Updates and uninstalling still close the app on their own.
+- **Windows: a small diagnostic log** is kept in the installation folder (two files of up to 256 KB, readable only by administrators). It records short event names and error codes, with keys, addresses and file paths filtered out, and is removed when you uninstall. If the previous run ended unexpectedly, the next one notes it, so support can see what happened from the report in the app.
+
 ## 0.3.5 (build 19) — 2026-12-07
 
 ### Added
