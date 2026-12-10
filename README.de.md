@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="Neueste Version" src="https://img.shields.io/badge/release-0.3.5%20(build%2021)-c6ff2e?style=flat-square"></a>
+  <a href="https://github.com/TRUE-CONNECT-APP/true-connect/releases/latest"><img alt="Neueste Version" src="https://img.shields.io/badge/release-0.3.5%20(build%2022)-c6ff2e?style=flat-square"></a>
   <img alt="Windows 10 und 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square">
   <img alt="macOS 13 oder neuer" src="https://img.shields.io/badge/macOS-13%2B-555555?style=flat-square">
   <img alt="Android 7.0 oder neuer" src="https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square">
@@ -72,7 +72,7 @@ In diesem Repository veröffentlichen wir installationsfertige Builds, Installat
 
 ## Download
 
-Aktuelle Version: **0.3.5, Build 21** für Windows. Android, macOS und Linux bleiben bei **Build 19**: Dort hat sich nichts geändert. Die Links zeigen immer auf die neueste Version.
+Aktuelle Version: **0.3.5, Build 22**. Die Links zeigen immer auf die neueste Version.
 
 | System | Download | Voraussetzungen |
 | --- | --- | --- |
