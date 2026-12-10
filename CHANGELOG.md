@@ -3,6 +3,14 @@
 All notable changes to the TRUE CONNECT app. Newest first.
 Version numbers follow the pattern `0.3.5 (build 18)`: the build number grows with every release.
 
+## 0.3.5 (build 23) — 2026-12-10
+
+New builds for Windows, Android, macOS and Linux.
+
+### Changed
+- **Mobile internet now expands.** Tap the arrow and pick a server yourself, or keep **AUTO**.
+- **Mobile internet servers show their ping.** The crown adds a server to **Favorites**.
+
 ## 0.3.5 (build 22) — 2026-12-10
 
 New builds for Windows, Android, macOS and Linux.
