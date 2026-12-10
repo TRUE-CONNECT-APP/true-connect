@@ -3,6 +3,17 @@
 All notable changes to the TRUE CONNECT app. Newest first.
 Version numbers follow the pattern `0.3.5 (build 18)`: the build number grows with every release.
 
+## 0.3.5 (build 22) — 2026-12-10
+
+New builds for Windows, Android, macOS and Linux.
+
+### Added
+- **Add your subscription from the website with one button.** TRUE CONNECT opens by itself and asks whether to add the key. A key you have not approved is never added. If the new key does not work (the subscription has ended, all places are taken or it is paused), your previous key stays in place.
+- **An app number like `TC-XXXX-XXXX`.** Mention it when you write to support.
+
+### Changed
+- **Windows, Android and macOS: updates are checked on every launch.** **Later** postpones only the version that was offered.
+
 ## 0.3.5 (build 21) — 2026-12-08
 
 Windows only. Android, macOS and Linux stay on build 19 and there is no new file for them. Build 20 was never released; its changes are included here.
