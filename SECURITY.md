@@ -8,7 +8,7 @@ We fix security issues in the latest release only. Please update to the newest v
 
 | Version | Supported |
 | --- | --- |
-| 0.3.5 (build 23), latest | Yes |
+| 0.3.5 (build 25 for Windows and Android, build 23 for macOS and Linux), latest | Yes |
 | Older builds | No, please update |
 
 ## Reporting a vulnerability
