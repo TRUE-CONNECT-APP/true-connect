@@ -3,6 +3,20 @@
 All notable changes to the TRUE CONNECT app. Newest first.
 Version numbers follow the pattern `0.3.5 (build 18)`: the build number grows with every release.
 
+## 0.3.5 (build 25) — 2026-12-12
+
+New builds for Windows and Android. macOS and Linux stay on build 23 and there is no new file for them. Build 24 was not published here; its changes are included in this build.
+
+### Added
+- **Built-in traffic protection.** TRUE CONNECT blocks torrent traffic, connections to mining pools and connections to known addresses linked to infected devices.
+- **Clear warnings.** When TRUE CONNECT can identify the app, the warning shows its name and tells you what to do.
+
+### Fixed
+- **Windows: no more getting stuck after a dropped connection.** TRUE CONNECT reconnects without restarting your computer.
+
+### Unchanged
+- Browsing, games and calls work as before. Devices on your home network and sites that open directly are not affected.
+
 ## 0.3.5 (build 23) — 2026-12-10
 
 New builds for Windows, Android, macOS and Linux.
